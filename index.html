@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Mini Budget Tracker</h1>
+
+    <h3>Add Expense</h3>
+    Amount: <input type="number" id="amount" placeholder="Enter amount">
+    Category: 
+    <select id="category">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Entertainment</option>
+      <option>Other</option>
+    </select>
+    <button onclick="addExpense()">Add</button>
+
+    <h3>Expenses:</h3>
+    <ul id="expenseList"></ul>
+
+    <h3>Total Spent: $<span id="total">0</span></h3>
+
+    <h3>Category Summary:</h3>
+    <ul id="categorySummary"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
